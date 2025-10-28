@@ -3,7 +3,7 @@
     using System;
     using System.Data.Entity.Migrations;
     
-    public partial class AddUserFields : DbMigration
+    public partial class UpadateDB : DbMigration
     {
         public override void Up()
         {

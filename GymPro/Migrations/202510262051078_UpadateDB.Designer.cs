@@ -7,13 +7,13 @@ namespace GymPro.Migrations
     using System.Resources;
     
     [GeneratedCode("EntityFramework.Migrations", "6.4.4")]
-    public sealed partial class AddUserFields : IMigrationMetadata
+    public sealed partial class UpadateDB : IMigrationMetadata
     {
-        private readonly ResourceManager Resources = new ResourceManager(typeof(AddUserFields));
+        private readonly ResourceManager Resources = new ResourceManager(typeof(UpadateDB));
         
         string IMigrationMetadata.Id
         {
-            get { return "202510260640209_AddUserFields"; }
+            get { return "202510262051078_UpadateDB"; }
         }
         
         string IMigrationMetadata.Source

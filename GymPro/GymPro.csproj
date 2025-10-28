@@ -186,13 +186,9 @@
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
-    <Compile Include="Migrations\202510181917114_InitDatabase.cs" />
-    <Compile Include="Migrations\202510181917114_InitDatabase.Designer.cs">
-      <DependentUpon>202510181917114_InitDatabase.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Migrations\202510260640209_AddUserFields.cs" />
-    <Compile Include="Migrations\202510260640209_AddUserFields.Designer.cs">
-      <DependentUpon>202510260640209_AddUserFields.cs</DependentUpon>
+    <Compile Include="Migrations\202510262051078_UpadateDB.cs" />
+    <Compile Include="Migrations\202510262051078_UpadateDB.Designer.cs">
+      <DependentUpon>202510262051078_UpadateDB.cs</DependentUpon>
     </Compile>
     <Compile Include="Migrations\Configuration.cs" />
     <Compile Include="Models\AccountViewModels.cs" />
@@ -322,6 +318,7 @@
     <Content Include="Views\AdminDashboard\Index.cshtml" />
     <Content Include="Views\PTDashboard\Index.cshtml" />
     <Content Include="Views\UserDashboard\Index.cshtml" />
+    <Content Include="Views\Shared\_LayoutUser.cshtml" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />
@@ -355,11 +352,8 @@
     <Content Include="Scripts\jquery-3.7.0.min.map" />
   </ItemGroup>
   <ItemGroup>
-    <EmbeddedResource Include="Migrations\202510181917114_InitDatabase.resx">
-      <DependentUpon>202510181917114_InitDatabase.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Migrations\202510260640209_AddUserFields.resx">
-      <DependentUpon>202510260640209_AddUserFields.cs</DependentUpon>
+    <EmbeddedResource Include="Migrations\202510262051078_UpadateDB.resx">
+      <DependentUpon>202510262051078_UpadateDB.cs</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <PropertyGroup>
