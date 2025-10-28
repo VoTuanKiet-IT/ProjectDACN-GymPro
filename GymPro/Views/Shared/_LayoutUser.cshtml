@@ -21,12 +21,16 @@
                     <li>@Html.ActionLink("Hội Viên", "HoiVienListView", "HoiVien", new { area = "" }, new { @class = "nav-link" })</li>
                     <li>@Html.ActionLink("Gói Tập", "GoiTapListView", "GoiTap", new { area = "" }, new { @class = "nav-link" })</li>
                     
-
+                    
                 </ul>
                 @Html.Partial("_LoginPartial")
             </div>
         </div>
     </nav>
+
+
+
+    <div>   </div>
     <div class="container body-content">
         @RenderBody()
         <hr />
